@@ -1,0 +1,66 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 2.2;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #87CEEB, #90EE90); /* 淡蓝到浅绿的渐变 */
+    color: #fff; /* 文字颜色设置为白色 */
+}
+.container {
+    width: 80%;
+    margin: 50px auto;
+    padding: 20px;
+    background: #fff; /* 容器背景颜色设置为白色 */
+    opacity: 0.8; /* 容器的透明度 */
+    border-radius: 8px; /* 圆角效果 */
+    box-shadow: 0 4px 8px rgba(186, 202, 202, 0.1); /* 添加阴影效果 */
+}
+h2 {
+    font-weight: 500;
+    color: #333;
+    border-left: 5px solid #5c87b2;
+    padding-left: 10px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    transition: all 0.3s ease-in-out;
+}
+h2:hover {
+    color: #5c87b2;
+    border-left-color: #fff;
+}
+p {
+    margin: 10px 0;
+    font-size: 17px;
+}
+.intro {
+    background: #fff;
+    padding: 20px;
+    border-left: 5px solid #333;
+    margin-bottom: 20px;
+    color:rgb(40, 30, 30);
+    font-weight: 600;
+    font-style: italic;
+    font-size: 20px;
+}
+.image-row {
+    display: flex;           /* 启用Flexbox布局 */
+    justify-content: space-between; /* 图片之间的间距平均分布 */
+    align-items: center;     /* 如果需要，可以垂直居中图片 */
+}
+
+.image-row img {
+    width: calc(49% - 10px); /* 设置图片宽度为容器的49%减去间隔的一半 */
+    margin: 5px;              /* 设置图片之间的间隔 */
+    width: 100%; /* 使图片自适应容器宽度 */
+    height: auto; /* 保持图片比例 */
+    margin: 5px;
+    transition: transform 0.3s ease;
+    border: 2px solid #fff; /* 初始边框颜色 */
+    transition: border-color 0.3s ease-in-out, transform 0.3s ease;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3)); /* 初始光晕效果 */
+}
+.image-row img:hover {
+    transform: scale(1.05); /* 鼠标悬停时放大图片 */
+    border-color: #2c4864; /* 鼠标悬停时边框颜色改变 */
+    filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.5)); /* 鼠标悬停时光晕加深 */
+}

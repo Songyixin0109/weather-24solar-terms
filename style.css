@@ -1,0 +1,691 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+.w {
+    width: 1200px;
+    margin: auto;
+}
+
+body {
+    width: 100%;
+    height: 1500px;
+}
+
+.header {
+    height: 70px;
+    /* background-color: pink; */
+    margin: 0 auto;
+}
+
+.logo {
+    float: left;
+    width: 150px;
+    height: 70px;
+    /* background-color: rgb(255, 202, 224); */
+    line-height: 70px;
+    padding: 0 10px;
+    font-size: 30px;
+    /* color: indianred; */
+    color: ivory;
+    font-weight: 700;
+}
+
+
+.search {
+    float: left;
+    width: 412px;
+    height: 42px;
+    /* background-color: skyblue; */
+    margin-left: 20px;
+    margin-top: 3px;
+}
+
+.search input {
+    float: left;
+    width: 345px;
+    height: 40px;
+    border: 1px solid rgb(19, 60, 147);
+    border-right: 0;
+    border-radius: 10px 0 0 10px;
+    outline: none;
+    color: #bfbfbf;
+    font-size: 14px;
+    padding-left: 15px;
+    margin: 10px 0;
+}
+
+.search button {
+    float: left;
+    width: 50px;
+    height: 42px;
+    background-color: rgb(19, 60, 147);
+    border: 0;
+    border-radius: 0 10px 10px 0;
+    color: aliceblue;
+    margin: 10px 0;
+    padding-top: 3px;
+}
+
+.search button:hover {
+    background-image: linear-gradient(to bottom, #eee, #ccc);
+    /* 鼠标悬浮时的渐变背景 */
+}
+
+.banner {
+    height: 450px;
+    /* background-color: pink; */
+}
+
+
+.banner .loc {
+    height: 50px;
+    /* background-color: #a4fff3; */
+    line-height: 50px;
+    text-indent: 1em;
+    /* color: rgb(19, 60, 147); */
+    color: ivory;
+}
+
+.banner .weather1 {
+    height: 400px;
+    /* background-color: #84b3ff; */
+    border-radius: 20px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.25);
+}
+
+.banner .weather1 .wtitle {
+    /* height: 80px; */
+    padding-top: 20px;
+}
+
+.banner .weather1 .wtitle .wtitle1 {
+    height: 40px;
+    margin-left: 10px;
+    line-height: 30px;
+    font-size: 30px;
+    font-weight: 600;
+    color: ivory;
+
+}
+
+.banner .weather1 .wtitle #updatetime {
+    height: 30px;
+    font-size: 18px;
+    line-height: 30px;
+    color: ivory;
+    margin-left: 10px;
+    line-height: 20px;
+}
+
+.banner .weather1 .summarycontainer {
+    height: 100px;
+    margin-left: 10px;
+}
+
+.banner .weather1 .summarycontainer .overview {
+    height: 130px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 30px;
+    /* background-color: #fff; */
+}
+
+.banner .weather1 .summarycontainer .overview .picture {
+    float: left;
+    margin-right: 20px;
+    height: 225px;
+    width: 225px;
+    background-color: transparent;
+    /* 透明背景 */
+
+}
+
+.banner .weather1 .summarycontainer .overview .picture img {
+    max-width: 100%;
+    /* 图片最大宽度为容器宽度 */
+    max-height: 100%;
+    /* 图片最大高度为容器高度 */
+    display: block;
+    /* 将图片设置为块级元素，以消除默认的行内元素间隙 */
+    margin: auto;
+    /* 居中图片 */
+}
+
+.banner .weather1 .dress {
+    float: left;
+    margin-right: 20px;
+    height: 225px;
+    width: 225px;
+    background-color: transparent;
+    /* 透明背景 */
+
+}
+
+.banner .weather1 .dress img {
+    max-width: 100%;
+    /* 图片最大宽度为容器宽度 */
+    max-height: 100%;
+    /* 图片最大高度为容器高度 */
+    display: block;
+    /* 将图片设置为块级元素，以消除默认的行内元素间隙 */
+    margin: auto;
+    /* 居中图片 */
+}
+
+.banner .weather1 .summarycontainer .overview .temp {
+    float: left;
+    height: 100px;
+    width: 220px;
+}
+
+.banner .weather1 .summarycontainer .overview .temp .digit {
+    float: left;
+    height: 100px;
+    width: 120px;
+    font-size: 100px;
+    line-height: 100px;
+    color: ivory;
+}
+
+.banner .weather1 .summarycontainer .overview .temp .unit {
+    float: left;
+    height: 100px;
+    width: 100px;
+    font-size: 100px;
+    line-height: 100px;
+    color: ivory;
+
+}
+
+.banner .weather1 .summarycontainer .overview .odetail {
+    float: left;
+    height: 100px;
+    width: 300px;
+    margin-left: 70px;
+}
+
+.banner .weather1 .summarycontainer .overview .odetail .line1 {
+    width: 300px;
+    height: 70px;
+    line-height: 70px;
+    font-size: 40px;
+    font-weight: 400;
+    color: ivory;
+}
+
+.banner .weather1 .summarycontainer .overview .odetail .line2 {
+    width: 300px;
+    height: 30px;
+}
+
+.banner .weather1 .summarycontainer .overview .odetail .line2 .tiganwendu {
+    float: left;
+    width: 150px;
+    height: 30px;
+    line-height: 30px;
+    color: ivory;
+    font-size: 18px;
+}
+
+.banner .weather1 .summarycontainer .overview .odetail .line2 .data {
+    float: left;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    color: ivory;
+    font-size: 18px;
+}
+
+.banner .weather1 .dress {
+    float: right;
+    background-color: #fff;
+    height: 260px;
+    width: 260px;
+    margin-top: 40px;
+    margin-right: 40px;
+
+}
+
+.banner .weather1 .moredetail1 {
+    width: 600px;
+    height: 100px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.banner .weather1 .moredetail1 p {
+    height: 35px;
+    line-height: 50px;
+    color: ivory;
+    font-size: 20px;
+}
+
+.banner .weather1 .moredetail2 {
+    width: 800px;
+    height: 30px;
+    margin-left: 285px;
+    margin-top: 20px;
+}
+
+.banner .weather1 .moredetail2 p {
+    display: block;
+    float: left;
+    line-height: 30px;
+    color: ivory;
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+.banner .weather1 .overview img,
+.banner .weather1 .dress img {
+    border-radius: 8px;
+    /* 圆角 */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    /* 阴影 */
+}
+
+.main {
+    height: 600px;
+    /* background-color: #67a1ff; */
+}
+
+.main .ftitle {
+    margin-top: 20px;
+    height: 40px;
+    /* background-color: #c7adff; */
+    line-height: 40px;
+    border-bottom: 1px solid srgb(255, 255, 255);
+    text-indent: 1em;
+    font-size: 25px;
+    font-weight: 600;
+    /* color: rgb(19, 60, 147); */
+    color: ivory;
+}
+
+.main .days {
+    height: 200px;
+    /* background-color: #bcd7ff; */
+}
+
+
+.main ul li {
+    display: flex;
+    /* 列表项内部使用 Flexbox 布局 */
+    flex-direction: column;
+    align-items: left;
+    float: left;
+    width: 140px;
+    height: 200px;
+    /* background-color: #cfff9e; */
+    border-radius: 10px;
+    margin-right: 10px;
+    margin-top: 20px;
+    list-style: none;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.25);
+    color: ivory;
+}
+
+.main ul li:hover {
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.main ul .day1 {
+    width: 300px;
+    /* background-color: #ffa0a0; */
+}
+
+.main ul .day7 {
+    margin-right: 0;
+}
+
+.main ul li .time {
+    margin-top: 20px;
+    width: 100%;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 550;
+    color: ivory;
+}
+
+.main ul li .pictureNow {
+    margin-right: 0px;
+    margin-left: 115px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    height: 70px;
+    width: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+}
+
+.main ul li .pictureNow img {
+    max-width: 100%;
+    max-height: 100%;
+    display: block;
+    margin: center;
+}
+
+.main ul li .picture {
+    margin-right: 0px;
+    margin-left: 35px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    height: 70px;
+    width: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+}
+
+.main ul li .picture img {
+    max-width: 100%;
+    max-height: 100%;
+    display: block;
+    margin: center;
+}
+
+.main ul li .weather {
+    font-size: large;
+    font-weight: 600;
+    width: 100%;
+    text-align: center;
+}
+
+.main ul li .temperature {
+    width: 100%;
+    font-size: large;
+    font-weight: 500;
+    text-align: center;
+}
+
+.main ul li .date {
+    margin-top: 10px;
+    font-size: medium;
+    width: 100%;
+    text-align: center;
+}
+
+.main .detail {
+    height: 500px;
+    /* background-color: #fdc7fe; */
+    border-radius: 15px;
+    /* box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.25); */
+}
+
+.main .detail .dtitle {
+    margin-top: 40px;
+    height: 40px;
+    /* background-color: #c7adff; */
+    line-height: 40px;
+    border-bottom: 1px solid srgb(255, 255, 255);
+    text-indent: 1em;
+    font-size: 25px;
+    font-weight: 600;
+    /* color: rgb(19, 60, 147); */
+    color: ivory;
+}
+
+.main .detail ul li {
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    float: left;
+    border-radius: 10px;
+    margin-right: 10px;
+    list-style: none;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.25);
+    width: 140px;
+    height: 250px;
+    margin-top: 20px;
+}
+
+
+.main .detail ul li .picture {
+    margin-left: 40px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    height: 60px;
+    width: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+}
+
+.main .detail ul li .picture img {
+    max-width: 100%;
+    max-height: 100%;
+    display: block;
+    margin: center;
+}
+
+.main .detail ul li .weather {
+    font-size: large;
+    font-weight: 600;
+    width: 100%;
+    text-align: center;
+}
+
+.main .detail ul li .temperature {
+    font-weight: 500;
+    width: 100%;
+    text-align: center;
+}
+
+.main .detail ul li .time {
+    font-size: 20px;
+    width: 100%;
+    text-align: center;
+    font-weight: 400;
+}
+
+.b {
+    width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+    height: 300px;
+}
+
+.hours {
+    display: flex;
+    width: max-content;
+}
+
+.hours li {
+    flex: 0 0 auto;
+    width: 200px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1155px;
+    /* 增加最大宽度限制到 1200px */
+    padding: 20px;
+    transform: translateY(-180px);
+    /* 向上移动 */
+    width: 1200px;
+    margin-left: 2px;
+    /* 向左移动 */
+    border-radius: 10px;
+    /* 设置圆角大小为10px */
+    box-shadow:
+        0 -5px 10px rgba(0, 0, 0, 0.1),
+        /* 上方较浅的阴影 */
+        0 20px 30px rgba(0, 0, 0, 0.3);
+    /* 下方较深的阴影 */
+}
+
+.container .row {
+    display: flex;
+    /* 使用flex布局让盒子排列更紧密 */
+    justify-content: space-between;
+    gap: 10px;
+    /* 减小盒子间的间隔 */
+}
+
+h1 {
+    text-align: left;
+    /* 标题文字居左 */
+    margin-bottom: 20px;
+    /* 标题和第一排盒子之间的间隙 */
+    color: ivory;
+    font-size: 25px;
+    font-weight: 600;
+    margin-left: 10px;
+}
+
+.row {
+    display: flex;
+    /* 使用flex布局 */
+    justify-content: space-between;
+    /* 盒子之间平均分布，两端对齐 */
+    margin-bottom: 20px;
+    /* 两排之间的间隙 */
+}
+
+.box {
+    width: 125px;
+    height: 125px;
+    margin: 2px 5px;
+    /* 简化上下外边距，如果需要不同，可以单独设置 */
+    background-color: #fff;
+    border: 1px solid #ddd;
+    text-align: center;
+    box-sizing: border-box;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+    margin-left: 5px;
+    margin-right: 5px;
+    padding: 2px;
+    border-radius: 15px;
+    /* 添加圆角边框 */
+    transition: width 0.5s ease, height 0.5s ease;
+    /* 添加过渡效果 */
+    transition: transform 0.5s ease;
+    /* 平滑过渡效果 */
+    transform-origin: center center;
+    /* 设置以中心为中心 */
+    transition: all 0.3s ease;
+    /* 包括宽度、高度和transform的过渡效果 */
+}
+
+.box:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    /* 鼠标悬停时的阴影效果 */
+}
+
+.box img {
+    width: 100%;
+    height: auto;
+    object-fit: fill;
+    position: absolute;
+    object-fit: cover; /* 确保图片覆盖整个.box，同时保持宽高比 */
+    top: 0;
+    left: 0;
+    transition: box-shadow 0.3s ease-in-out;
+    transition: transform 0.5s ease;
+    /* 平滑过渡效果 */
+    transition: transform 0.3s ease;
+}
+
+.box:hover img {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.7);
+    /* 鼠标悬停时的阴影效果 */
+}
+
+.box:hover .hover-text {
+    display: block;
+    /* 鼠标悬停时显示文字 */
+}
+
+.slide-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.text {
+    display: none;
+    position: absolute;
+    bottom: 5px;
+    left: 0;
+    right:0;
+    background-color: rgba(0, 0, 0, 0.3);
+    color: white;
+    padding: 5px;
+    font-size: 11px;
+} 
+/* 鼠标悬停时显示文字 */
+.box:hover .text {
+    display: block;
+  }
+/* 定义动画名称为slideshow */
+@keyframes slideshow {
+    0% {
+        opacity: 1;
+    }
+    33.333% {
+        opacity: 0;
+    }
+    66.666% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+.slide {
+    position: absolute;
+    opacity: 0;/* 初始状态不可见 */
+    animation-name: slideshow; /* 使用定义的动画 */
+    animation-duration: 9s;/* 总动画时间 */
+    animation-iteration-count: infinite;/* 无限次播放 */
+    animation-fill-mode: forwards;/* 动画结束后停留在最后一帧 */
+}
+.slide:first-child {
+    opacity: 1;
+}
+/* 为每个图片设置不同的动画延迟 */
+.slide:nth-child(1) {
+    animation-delay: 0s;
+}
+.slide:nth-child(2) {
+    animation-delay: 3s;
+}
+.slide:nth-child(3) {
+    animation-delay: 6s;
+}
+
+/* 确保.box类元素能够包含所有图片 */
+.box {
+    position: relative;
+}
+
+.cloud {
+    position: absolute;
+    background-image: url('images/cloud.jpg'); /* 云朵图片 */
+    background-size: contain; /* 确保图片完全显示 */
+    opacity: 0.8; /* 云朵半透明 */
+  }
+  @keyframes moveCloud {
+    from {
+      transform: translateX(100%);
+    }
+    to {
+      transform: translateX(-100%);
+    }
+  }
